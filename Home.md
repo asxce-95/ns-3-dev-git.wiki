@@ -12,7 +12,7 @@ Week 2 (May 04 - 10, 2020)
 Week 3 (May 11 - May 17, 2020)
 
     Completed the setting up of Github repository for this assignment.
-    Modified eval-app.cc file.
+    Modified eval-topology.cc file.
     Deleted eval-ts.h file.
     Deleted eval-ts.cc file.
     Modified wscript file.

@@ -19,6 +19,11 @@ Week 3 (May 11 - May 17, 2020)
     Commited the modification in new branch 'enhancements'.
 
 
+Week 4 (May 22 - May 28, 2020)
+
+    Generated graphs on modified code.
+    Compared the graphs with previously generated graphs.
+
 
 
 
